@@ -21,7 +21,7 @@ jobs:
           registry: ghcr.io
           username: ${{ github.repository_owner }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - uses: binarygale-gha/docker-tag-list-gen@v1
+      - uses: skyschub-gha/docker-tag-list-gen@v1
         id: tag_list
         with:
           roots: |
